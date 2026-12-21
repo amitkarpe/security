@@ -25,27 +25,48 @@ disclosure**.
 
 ---
 
+## 📊 Program scoreboard
+
+> **As of 2026-12-22 00:31 IST** · snapshot date 22 Dec 2026 · refreshed daily ~09:00 IST.
+> Counts are reported **conservatively**: a reply is only an "acknowledgement"
+> or "confirmation" if the team or developer actually said so. Unresolved
+> items are marked **unverified** rather than guessed. A failed send is **not**
+> counted as sent.
+
+| Metric | 🟦 WordPress plugins | 🔷 Drupal modules |
+|---|:--:|:--:|
+| Reports sent — total *(per ledger)* | 54 | 35 bundles / 36 findings |
+| Sent today | 0 *(queue held)* | 0 |
+| Dropped by design — not sent | 1 | 1 |
+| Failed send — held for retry *(not counted as sent)* | 0 | 1 |
+| Queued / approved, awaiting send | 14 | 0 |
+| **Replies — acknowledged by team** | **0** | **0** |
+| **Replies — forwarded to developer by team** | **0** | 0 |
+| Replies — directed to "contact developer first", no action | 22 *(verified)* | 0 |
+| Replies — report quality disputed | 4 *(verified)* | 0 |
+| Replies — could not confirm / no security impact | 2 *(verified)* | 0 |
+| **Confirmed / fixed / CVE assigned** | **0** | **0** |
+| Reply status still being reconciled | unverified | — |
+
+**Program totals: 0 acknowledgements · 0 confirmed fixes · 0 CVEs.**
+
+> **Note (22 Dec 2026):** earlier versions of this page showed counts as
+> "forwarded to developers" / "acknowledged / in progress." Those were
+> re-checked against the teams' **actual replies** and were not confirmed. The
+> WordPress.org Plugins Team's responses direct the researcher to **contact the
+> plugin developer directly first**, and the team has taken no action on these
+> reports. The figures above are corrected and conservative. Drupal reports
+> remain fully confidential and unacknowledged.
+
+---
+
 ## 🗂️ How to read the tiers
 
 | Tier | Meaning | What is shown |
 |:----:|---------|----------------|
 | 🟢 **A — Public / fixed** | A public advisory, CVE/GHSA, or fix exists | Project · class · status · link to the public advisory/fix |
-| 🟡 **B — Acknowledged / in progress** | The maintainer or ecosystem team has the report and is acting | Project · status · date — **no technical detail** |
+| 🟡 **B — Acknowledged / in progress** | A maintainer or security team has the report and is acting | Project · status · date — **no technical detail** |
 | ⚪ **C — Privately reported** | Reported privately, not yet confirmed/fixed | **Aggregate counts by ecosystem only — no project names** |
-
----
-
-## 📊 Program at a glance
-
-> _As of 21 Dec 2026 — updating as disclosures progress._
-
-| Ecosystem | Reported to ecosystem team | Forwarded to developers | In coordinated preparation |
-|-----------|:--:|:--:|:--:|
-| 🟦 WordPress plugins | 18 | 7 | additional (withheld) |
-| 🔷 Drupal modules | — | — | confidential (withheld) |
-
-*Counts are being reconciled against our records; project names for
-unconfirmed findings are deliberately omitted.*
 
 ---
 
@@ -56,21 +77,20 @@ fix to link to. ✅ This section fills in as disclosures become public.
 
 ## 🟡 Tier B — Acknowledged / in progress
 
-Several WordPress plugin reports have been received by the WordPress.org
-Plugins Team; **7** were judged complete and forwarded to the respective
-developers. Project-level status and dates will be listed here — **no
-technical detail** — as reconciled and as embargoes allow.
+_None yet._ **No** WordPress or Drupal finding has been acknowledged or marked
+in-progress by a maintainer or security team. The WordPress.org Plugins Team's
+replies direct the researcher to contact the plugin developer directly first;
+no team action has been recorded on these reports.
 
 ## ⚪ Tier C — Privately reported (aggregate)
 
-Additional findings have been privately reported and/or are in coordinated
-disclosure preparation; **details are withheld**. Shown as aggregate counts
-by ecosystem only — **no project names** — until a maintainer confirms.
-Drupal findings remain fully confidential until the Drupal security team
-publishes.
+All findings to date sit here: privately reported and/or in coordinated
+disclosure preparation, **details withheld**. Shown as aggregate counts by
+ecosystem only — **no project names** — until a maintainer confirms. Drupal
+findings remain fully confidential until the Drupal security team publishes.
 
 ---
 
 <sub>Defensive security research in isolated labs · coordinated disclosure
 only · AI-agent-assisted validation with human review before any report is
-sent · maintained as disclosures progress.</sub>
+sent · refreshed daily as disclosures progress.</sub>
