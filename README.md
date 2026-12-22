@@ -27,36 +27,45 @@ disclosure**.
 
 ## 📊 Program scoreboard
 
-> **As of 2026-12-22 00:31 IST** · snapshot date 22 Dec 2026 · refreshed daily ~09:00 IST.
+> **As of 2026-12-22 09:00 IST** · snapshot date 22 Dec 2026 · refreshed daily ~09:00 IST.
 > Counts are reported **conservatively**: a reply is only an "acknowledgement"
 > or "confirmation" if the team or developer actually said so. Unresolved
 > items are marked **unverified** rather than guessed. A failed send is **not**
-> counted as sent.
+> counted as sent. "Reports sent" is taken straight from the send records —
+> one count per report actually emailed, de-duplicated by message ID.
 
 | Metric | 🟦 WordPress plugins | 🔷 Drupal modules |
 |---|:--:|:--:|
-| Reports sent — total *(per ledger)* | 54 | 35 bundles / 36 findings |
+| Reports sent — total *(verified from send records)* | 44 | 35 bundles / 36 findings |
 | Sent today | 0 *(queue held)* | 0 |
-| Dropped by design — not sent | 1 | 1 |
+| Dropped at review — not sent | 3 | 8 |
 | Failed send — held for retry *(not counted as sent)* | 0 | 1 |
-| Queued / approved, awaiting send | 14 | 0 |
+| Queued / approved, awaiting send *(held)* | 14 | 0 |
 | **Replies — acknowledged by team** | **0** | **0** |
 | **Replies — forwarded to developer by team** | **0** | 0 |
 | Replies — directed to "contact developer first", no action | 22 *(verified)* | 0 |
 | Replies — report quality disputed | 4 *(verified)* | 0 |
 | Replies — could not confirm / no security impact | 2 *(verified)* | 0 |
 | **Confirmed / fixed / CVE assigned** | **0** | **0** |
-| Reply status still being reconciled | unverified | — |
 
-**Program totals: 0 acknowledgements · 0 confirmed fixes · 0 CVEs.**
+**Program totals: 79 reports sent · 0 acknowledgements · 0 confirmed fixes · 0 CVEs.**
 
-> **Note (22 Dec 2026):** earlier versions of this page showed counts as
-> "forwarded to developers" / "acknowledged / in progress." Those were
-> re-checked against the teams' **actual replies** and were not confirmed. The
-> WordPress.org Plugins Team's responses direct the researcher to **contact the
-> plugin developer directly first**, and the team has taken no action on these
-> reports. The figures above are corrected and conservative. Drupal reports
-> remain fully confidential and unacknowledged.
+> **Routing (as of 22 Dec 2026):** the WordPress disclosure route is **under
+> review**. The WordPress.org Plugins Team channel is **stopped** — its replies
+> directed the researcher to contact the plugin developer directly first and the
+> team took no action. A coordinator (CNA) pilot for a small number of the
+> strongest findings is **proposed but not yet confirmed**. The queue is **held**;
+> **no sends are in progress**. Drupal reports remain fully confidential and
+> unacknowledged.
+
+> **Note (22 Dec 2026):** earlier versions of this page showed higher "sent"
+> counts and described replies as "forwarded to developers" / "acknowledged / in
+> progress." Those were re-checked against the send records and the teams'
+> **actual replies**. "Reports sent" is now counted directly from the send
+> records, de-duplicated by message ID (the earlier WordPress figure of 54 was
+> higher than the verified number and is corrected to 44). No reply has been
+> confirmed as an acknowledgement, a forward-to-developer, or a confirmation.
+> The figures above are conservative.
 
 ---
 
