@@ -27,7 +27,7 @@ disclosure**.
 
 ## 📊 Program scoreboard
 
-> **As of 2026-12-22 09:00 IST** · snapshot date 22 Dec 2026 · refreshed daily ~09:00 IST.
+> **As of 2026-12-23 09:02 IST** · snapshot date 23 Dec 2026 · refreshed daily ~09:00 IST.
 > Counts are reported **conservatively**: a reply is only an "acknowledgement"
 > or "confirmation" if the team or developer actually said so. Unresolved
 > items are marked **unverified** rather than guessed. A failed send is **not**
@@ -37,7 +37,7 @@ disclosure**.
 | Metric | 🟦 WordPress plugins | 🔷 Drupal modules |
 |---|:--:|:--:|
 | Reports sent — total *(verified from send records)* | 44 | 35 bundles / 36 findings |
-| Sent today | 0 *(queue held)* | 0 |
+| Sent today | 0 *(on hold)* | 0 *(on hold)* |
 | Dropped at review — not sent | 3 | 8 |
 | Failed send — held for retry *(not counted as sent)* | 0 | 1 |
 | Queued / approved, awaiting send *(held)* | 14 | 0 |
@@ -50,12 +50,17 @@ disclosure**.
 
 **Program totals: 79 reports sent · 0 acknowledgements · 0 confirmed fixes · 0 CVEs.**
 
-> **Routing (as of 22 Dec 2026):** the WordPress disclosure route is **under
-> review**. The WordPress.org Plugins Team channel is **stopped** — its replies
-> directed the researcher to contact the plugin developer directly first and the
-> team took no action. A coordinator (CNA) pilot for a small number of the
-> strongest findings is **proposed but not yet confirmed**. The queue is **held**;
-> **no sends are in progress**. Drupal reports remain fully confidential and
+> **Program status (as of 23 Dec 2026):** the program is on an **owner-directed
+> hold** that began 22 Dec 2026 — **no discovery, new sends, or inbox monitoring
+> are in progress**. All counts above are **unchanged from the 22 Dec snapshot**
+> and carry forward the last verified figures; no count is a guess.
+
+> **Routing (under review):** the WordPress disclosure route is **under review**.
+> The WordPress.org Plugins Team channel is **stopped** — its replies directed
+> the researcher to contact the plugin developer directly first and the team
+> took no action. A coordinator (CNA) pilot for a small number of the strongest
+> findings is **proposed but not yet confirmed**. The queue is **held**; **no
+> sends are in progress**. Drupal reports remain fully confidential and
 > unacknowledged.
 
 > **Note (22 Dec 2026):** earlier versions of this page showed higher "sent"
