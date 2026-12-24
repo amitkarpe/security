@@ -27,7 +27,7 @@ disclosure**.
 
 ## 📊 Program scoreboard
 
-> **As of 2026-12-23 09:02 IST** · snapshot date 23 Dec 2026 · refreshed daily ~09:00 IST.
+> **As of 2026-12-24 08:30 IST** · snapshot date 24 Dec 2026 · refreshed daily ~09:00 IST.
 > Counts are reported **conservatively**: a reply is only an "acknowledgement"
 > or "confirmation" if the team or developer actually said so. Unresolved
 > items are marked **unverified** rather than guessed. A failed send is **not**
@@ -50,7 +50,7 @@ disclosure**.
 
 **Program totals: 79 reports sent · 0 acknowledgements · 0 confirmed fixes · 0 CVEs.**
 
-> **Program status (as of 23 Dec 2026):** the program is on an **owner-directed
+> **Program status (as of 24 Dec 2026):** the program is on an **owner-directed
 > hold** that began 22 Dec 2026 — **no discovery, new sends, or inbox monitoring
 > are in progress**. All counts above are **unchanged from the 22 Dec snapshot**
 > and carry forward the last verified figures; no count is a guess.
